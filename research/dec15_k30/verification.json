@@ -1,0 +1,78 @@
+{
+  "status": "local comparison only",
+  "controller_sha256": "a5604e9b62e5f683d39847a6dcc032745710571888b8a66db94555bc9916096d",
+  "official_evaluator": {
+    "k": 0.3,
+    "sigma": 5.0,
+    "cost": 0.31484532669108456,
+    "stage1": 0.23701631130358647,
+    "power": 2.63351457003985,
+    "mmse": 0.07782901538749808,
+    "second_moment": 27.432685992714184,
+    "mean_x1": 0.0,
+    "error_estimate": 2.0075180958332422e-14,
+    "quadrature_error": 9.71445146547012e-17,
+    "n_pieces": 319,
+    "n_nodes": 26976,
+    "evaluator_version": "1.1.0"
+  },
+  "alternate_panel_cost": 0.31484532669108456,
+  "direct_integration": {
+    "8 / 0.0625": 0.3148453266910846,
+    "12 / 0.03125": 0.3148453266910846,
+    "16 / 0.025": 0.3148453266910846
+  },
+  "largest_check_difference": 5.551115123125783e-17,
+  "leaderboard_generated_at": "2026-12-15T01:35:42Z",
+  "leader_cost": 0.31484532669099385,
+  "leader_pieces": 719,
+  "cost_minus_leader": 9.070522111187529e-14,
+  "fixed_tolerance": 1e-13,
+  "total_tolerance": 1.5006831888638607e-13,
+  "inside_fixed_tolerance": true,
+  "record_holder_in_local_comparison": "kaiqing-zhang-optimal",
+  "local_ranking": [
+    {
+      "id": "kaiqing-zhang-optimal",
+      "rank": 1,
+      "tied": true,
+      "is_record": true
+    },
+    {
+      "id": "local-k30",
+      "rank": 1,
+      "tied": true,
+      "is_record": false
+    },
+    {
+      "id": "lyjlcbhtq-lobatto",
+      "rank": 3,
+      "tied": false,
+      "is_record": false
+    },
+    {
+      "id": "reference-curved-steps",
+      "rank": 4,
+      "tied": false,
+      "is_record": false
+    },
+    {
+      "id": "zhu-2026",
+      "rank": 5,
+      "tied": false,
+      "is_record": false
+    },
+    {
+      "id": "witsenhausen-two-point",
+      "rank": 6,
+      "tied": false,
+      "is_record": false
+    },
+    {
+      "id": "affine-optimal",
+      "rank": 7,
+      "tied": false,
+      "is_record": false
+    }
+  ]
+}

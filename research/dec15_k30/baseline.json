@@ -1,0 +1,109 @@
+{
+  "generated_at": "2026-12-15T01:35:42Z",
+  "evaluator_version": "1.1.0",
+  "record_rule": {
+    "tolerance": 1e-13,
+    "text": "A verified submission sets a new record only if its cost is below the current record by more than 1e-13 plus both evaluator error estimates."
+  },
+  "setting": "k0.30_s5",
+  "source": "https://github.com/hassanmunif/witsenhausen-leaderboard/blob/main/data/results.json",
+  "blob": "98c1fdaf5b772eefb59b7c727250ec6a8b9c1048",
+  "entries": [
+    {
+      "id": "kaiqing-zhang-optimal",
+      "name": "Kaiqing_Zhang_Optimal",
+      "authors": [
+        "Kaiqing Zhang"
+      ],
+      "date": "2026-12-14",
+      "rank": 1,
+      "tied": false,
+      "is_record": true,
+      "result": {
+        "cost": 0.31484532669099385,
+        "error_estimate": 2.999313792805364e-14,
+        "n_pieces": 719
+      }
+    },
+    {
+      "id": "lyjlcbhtq-lobatto",
+      "name": "Free-jump Lobatto collocation",
+      "authors": [
+        "lyjlcbhtq"
+      ],
+      "date": "2026-12-13",
+      "rank": 2,
+      "tied": false,
+      "is_record": false,
+      "result": {
+        "cost": 0.31484532669469406,
+        "error_estimate": 1.271822383161742e-14,
+        "n_pieces": 129
+      }
+    },
+    {
+      "id": "reference-curved-steps",
+      "name": "Curved sloped steps (6 steps per side, 4 sub-pieces each)",
+      "authors": [
+        "H. Munif"
+      ],
+      "date": "2026-11-16",
+      "rank": 3,
+      "tied": false,
+      "is_record": false,
+      "result": {
+        "cost": 0.31484532970109813,
+        "error_estimate": 7.84376495455663e-15,
+        "n_pieces": 49
+      }
+    },
+    {
+      "id": "zhu-2026",
+      "name": "Zhu's discretized transport map, 181 levels",
+      "authors": [
+        "Q. Zhu"
+      ],
+      "date": "2026-10-08",
+      "rank": 4,
+      "tied": false,
+      "is_record": false,
+      "result": {
+        "cost": 0.3297535942453859,
+        "error_estimate": 1.5768129948940805e-14,
+        "n_pieces": 181
+      }
+    },
+    {
+      "id": "witsenhausen-two-point",
+      "name": "Witsenhausen's two-point design, $f(x)=\\sigma\\,\\mathrm{sgn}(x)$",
+      "authors": [
+        "H. S. Witsenhausen"
+      ],
+      "date": "1968-02-01",
+      "rank": 5,
+      "tied": false,
+      "is_record": false,
+      "result": {
+        "cost": 0.9095417968881779,
+        "error_estimate": 4.569810479817607e-15,
+        "n_pieces": 2
+      }
+    },
+    {
+      "id": "affine-optimal",
+      "name": "Best linear controller",
+      "authors": [
+        "H. S. Witsenhausen"
+      ],
+      "date": "1968-02-01",
+      "rank": 6,
+      "tied": false,
+      "is_record": false,
+      "result": {
+        "cost": 0.9609000804315133,
+        "error_estimate": 3.413802859709539e-15,
+        "n_pieces": 1
+      }
+    }
+  ]
+}

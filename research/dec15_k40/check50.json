@@ -1,0 +1,29 @@
+{
+  "filename": "k50.json",
+  "sha256": "aeda5aae581a665648d22567f5f5c817f8283a308a6623e14ef5382fa9fe782b",
+  "official": {
+    "k": 0.5,
+    "sigma": 5.0,
+    "cost": 0.64099118534103,
+    "stage1": 0.39814872993541256,
+    "power": 1.5925949197416502,
+    "mmse": 0.24284245540561739,
+    "second_moment": 26.44704650307193,
+    "mean_x1": 0.0,
+    "error_estimate": 5.583671600487903e-14,
+    "quadrature_error": 5.551115123125783e-17,
+    "n_pieces": 600,
+    "n_nodes": 26928,
+    "evaluator_version": "1.1.0"
+  },
+  "direct": [
+    0.64099118534103,
+    0.64099118534103
+  ],
+  "reference": 0.6409911853409428,
+  "prior_pieces": 720,
+  "prior_error": 6.116075951754204e-14,
+  "margin": 2.1699747552242107e-13,
+  "difference": 8.715250743307479e-14,
+  "tie_slack": 1.2984496808934628e-13
+}
